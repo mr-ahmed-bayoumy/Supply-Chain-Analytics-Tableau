@@ -40,3 +40,9 @@ An executive Tableau dashboard and quarterly review summary designed to align **
 * `tableau/Supply_Chain_Dashboard.twbx` — Interactive Tableau workbook.
 * `visuals/` — Dashboard screenshot and executive review infographic.
 * `docs/project_scenario.pdf` — Business scenario and stakeholder requirements.
+
+---
+
+## Author
+
+**Ahmed Mahmoud Bayoumy | Data Analyst**
