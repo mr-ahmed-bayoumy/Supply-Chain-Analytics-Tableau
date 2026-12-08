@@ -1,4 +1,4 @@
-# Supply Chain Quarterly Review & Performance Dashboard (Tableau)
+# Supply Chain Quarterly Review & Performance Dashboard
 [![Microsoft Excel](https://img.shields.io/badge/Data%20Analysis-Excel-217346?logo=microsoftexcel&logoColor=white)](https://www.microsoft.com/microsoft-365/excel)
 [![Tableau](https://img.shields.io/badge/Dashboard-Tableau-5C4B8A?logo=tableau&logoColor=white)](https://www.tableau.com/)
 
