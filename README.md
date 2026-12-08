@@ -48,6 +48,4 @@ An executive Tableau dashboard and quarterly review summary designed to align **
 ---
 ## Author
 * **Ahmed Bayoumy** — Data Analyst | Power BI Developer
-* [LinkedIn Profile](www.linkedin.com/in/ahmed-mahmoud-bayoumy) | [GitHub Portfolio](## Author
-* **Ahmed Bayoumy** — Data Analyst | Power BI Developer
-* [LinkedIn Profile](www.linkedin.com/in/ahmed-mahmoud-bayoumy) | [GitHub Portfolio]([https://github.com/](https://github.com/mr-ahmed-bayoumy]))
+* [LinkedIn Profile](https://www.linkedin.com/in/ahmed-mahmoud-bayoumy) | [GitHub Portfolio](https://github.com/mr-ahmed-bayoumy)
