@@ -42,7 +42,6 @@ An executive Tableau dashboard and quarterly review summary designed to align **
 * `docs/project_scenario.pdf` — Business scenario and stakeholder requirements.
 
 ---
-
 ## Author
-
-**Ahmed Mahmoud Bayoumy | Data Analyst**
+* **Ahmed Bayoumy** — Data Analyst | Power BI Developer
+* [LinkedIn Profile](https://www.linkedin.com/) | [GitHub Portfolio](https://github.com/)
